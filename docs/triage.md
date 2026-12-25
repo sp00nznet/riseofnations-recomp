@@ -1,7 +1,6 @@
-# Triage: the recomp-ideas rule
+# Triage
 
-Scored against the four questions in
-[recomp-ideas](https://github.com/sp00nznet/recomp-ideas#the-rule-everything-here-is-measured-against)
+Scored against four questions
 before any code was written. Every number comes from the commands in
 [RECON.md](RECON.md), run on the Steam build (`riseofnations.exe`,
 PE timestamp 0x6674863F, 2024-06-20).
